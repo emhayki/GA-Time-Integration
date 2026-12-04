@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/17b727df-45f8-4162-b8e3-8073f140b52d
 
 **Code:** [`Examples/BackwardFacingStep.m`](Examples/BackwardFacingStep.m)
 
-#### • Flow past a square cylinder
+### • Flow past a square cylinder
 
 https://github.com/user-attachments/assets/bc41bc39-6808-49da-b205-e399d7a48e03
 
